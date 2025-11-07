@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "DZdsjPDapzfXJ47yT13818dgXDHO0VC5DR0n1qvNcZw=",
+  "Source": "PontualSystem.Api",
+  "BasePath": "_content/PontualSystem.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

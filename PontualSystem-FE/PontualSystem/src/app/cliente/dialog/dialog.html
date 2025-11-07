@@ -1,0 +1,47 @@
+<h2 mat-dialog-title *ngIf="!editar">Editar Dados do Cliente</h2>
+<h2 mat-dialog-title *ngIf="editar">Inserir Dados do Cliente</h2>
+
+
+<form [formGroup]="form" class="form-container">
+  <mat-form-field class="full-width" appearance="outline">
+    <mat-label>Razão Social</mat-label>
+    <input matInput type="text" formControlName="razaoSocial" placeholder="Razao Social" />
+  </mat-form-field>
+
+  <mat-form-field class="full-width" appearance="outline">
+    <mat-label>Nome Fantasia</mat-label>
+    <input matInput type="text" formControlName="nomefantasia" placeholder="Nome Fantasia" />
+    <mat-error *ngIf="form.get('nomefantasia')?.invalid && form.get('nomefantasia')?.touched">
+      Nome Fantasia é obrigatório.
+    </mat-error>
+  </mat-form-field>
+
+  <mat-form-field class="full-width" appearance="outline">
+    <mat-label>CNPJ</mat-label>
+    <input matInput type="text" formControlName="cnpj" placeholder="CNPJ" maxlength="18" mask="00.000.000/0000-00"
+    />
+    <mat-error *ngIf="form.get('cnpj')?.invalid && form.get('cnpj')?.touched">
+      O CNPJ deve conter exatamente 14 caracteres numéricos.
+    </mat-error>
+  </mat-form-field>
+
+  <mat-form-field class="full-width" appearance="outline">
+    <mat-label>Email</mat-label>
+    <input matInput type="email" formControlName="email" placeholder="Email" />
+    <mat-error *ngIf="form.get('email')?.invalid && form.get('email')?.touched">
+      Insira um email válido.
+    </mat-error>
+  </mat-form-field>
+
+  <mat-form-field class="full-width" appearance="outline">
+    <mat-label>Telefone</mat-label>
+    <input matInput type="text" formControlName="telefone" placeholder="Telefone" />
+    <mat-error *ngIf="form.get('telefone')?.invalid && form.get('telefone')?.touched">
+      Insira um número de telefone válido.
+    </mat-error>
+  </mat-form-field>
+
+  <div class="form-actions">
+    <button mat-raised-button color="primary" [disabled]="form.invalid" (click)="onSave()">Salvar</button>
+  </div>
+</form>

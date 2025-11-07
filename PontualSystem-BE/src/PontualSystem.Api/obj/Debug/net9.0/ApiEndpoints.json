@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "PontualSystem.Api.Controllers.ClientesController",
+    "Method": "Listar",
+    "RelativePath": "Clientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PontualSystem.Api.Controllers.ClientesController",
+    "Method": "Inserir",
+    "RelativePath": "Clientes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteRequest",
+        "Type": "PontualSystem.Application.Requests.ClienteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PontualSystem.Api.Controllers.ClientesController",
+    "Method": "Buscar",
+    "RelativePath": "Clientes/{idCliente}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCliente",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PontualSystem.Api.Controllers.ClientesController",
+    "Method": "Atualizar",
+    "RelativePath": "Clientes/{idCliente}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteRequest",
+        "Type": "PontualSystem.Application.Requests.ClienteRequest",
+        "IsRequired": true
+      },
+      {
+        "Name": "idCliente",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PontualSystem.Api.Controllers.ClientesController",
+    "Method": "Delete",
+    "RelativePath": "Clientes/{idCliente}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCliente",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

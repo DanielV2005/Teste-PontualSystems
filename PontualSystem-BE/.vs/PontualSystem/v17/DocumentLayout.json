@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D8CD00-4817-497F-9B59-6099E4B34A1C}|src\\PontualSystem.Api\\PontualSystem.Api.csproj|c:\\teste\\pontualsystem\\pontualsystem\\pontualsystem-be\\src\\pontualsystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0D8CD00-4817-497F-9B59-6099E4B34A1C}|src\\PontualSystem.Api\\PontualSystem.Api.csproj|solutionrelative:src\\pontualsystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2841E4B-788A-45F2-9260-F786837B0EDC}|src\\PontualSystem.Infrastructure\\PontualSystem.Infrastructure.csproj|c:\\teste\\pontualsystem\\pontualsystem\\pontualsystem-be\\src\\pontualsystem.infrastructure\\repositorio\\clientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2841E4B-788A-45F2-9260-F786837B0EDC}|src\\PontualSystem.Infrastructure\\PontualSystem.Infrastructure.csproj|solutionrelative:src\\pontualsystem.infrastructure\\repositorio\\clientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D8CD00-4817-497F-9B59-6099E4B34A1C}|src\\PontualSystem.Api\\PontualSystem.Api.csproj|c:\\teste\\pontualsystem\\pontualsystem\\pontualsystem-be\\src\\pontualsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0D8CD00-4817-497F-9B59-6099E4B34A1C}|src\\PontualSystem.Api\\PontualSystem.Api.csproj|solutionrelative:src\\pontualsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F493FD7F-DF9F-4630-B1B4-A54FFC0E6B42}|src\\PontualSystem.Domain\\PontualSystem.Domain.csproj|c:\\teste\\pontualsystem\\pontualsystem\\pontualsystem-be\\src\\pontualsystem.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F493FD7F-DF9F-4630-B1B4-A54FFC0E6B42}|src\\PontualSystem.Domain\\PontualSystem.Domain.csproj|solutionrelative:src\\pontualsystem.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC78EDF-D592-4CFF-B349-3802CCD56741}|src\\PontualSystem.Application\\PontualSystem.Application.csproj|c:\\teste\\pontualsystem\\pontualsystem\\pontualsystem-be\\src\\pontualsystem.application\\servicos\\clientesservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC78EDF-D592-4CFF-B349-3802CCD56741}|src\\PontualSystem.Application\\PontualSystem.Application.csproj|solutionrelative:src\\pontualsystem.application\\servicos\\clientesservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D8CD00-4817-497F-9B59-6099E4B34A1C}|src\\PontualSystem.Api\\PontualSystem.Api.csproj|c:\\teste\\pontualsystem\\pontualsystem\\pontualsystem-be\\src\\pontualsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D8CD00-4817-497F-9B59-6099E4B34A1C}|src\\PontualSystem.Api\\PontualSystem.Api.csproj|solutionrelative:src\\pontualsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC78EDF-D592-4CFF-B349-3802CCD56741}|src\\PontualSystem.Application\\PontualSystem.Application.csproj|c:\\teste\\pontualsystem\\pontualsystem\\pontualsystem-be\\src\\pontualsystem.application\\fluentvalidation\\clientevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC78EDF-D592-4CFF-B349-3802CCD56741}|src\\PontualSystem.Application\\PontualSystem.Application.csproj|solutionrelative:src\\pontualsystem.application\\fluentvalidation\\clientevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\PontualSystem.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\PontualSystem.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T20:24:51.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\PontualSystem.Api\\appsettings.json",
+              "ToolTip": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Api\\appsettings.json",
+              "RelativeToolTip": "src\\PontualSystem.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T20:24:41.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Domain\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "src\\PontualSystem.Domain\\Entities\\Cliente.cs",
+              "ToolTip": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Domain\\Entities\\Cliente.cs",
+              "RelativeToolTip": "src\\PontualSystem.Domain\\Entities\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:15:41.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\PontualSystem.Api\\Program.cs",
+              "ToolTip": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Api\\Program.cs",
+              "RelativeToolTip": "src\\PontualSystem.Api\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:54:51.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClienteValidation.cs",
+              "DocumentMoniker": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Application\\FluentValidation\\ClienteValidation.cs",
+              "RelativeDocumentMoniker": "src\\PontualSystem.Application\\FluentValidation\\ClienteValidation.cs",
+              "ToolTip": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Application\\FluentValidation\\ClienteValidation.cs",
+              "RelativeToolTip": "src\\PontualSystem.Application\\FluentValidation\\ClienteValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:53:28.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientesRepositorio.cs",
+              "DocumentMoniker": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Infrastructure\\Repositorio\\ClientesRepositorio.cs",
+              "RelativeDocumentMoniker": "src\\PontualSystem.Infrastructure\\Repositorio\\ClientesRepositorio.cs",
+              "ToolTip": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Infrastructure\\Repositorio\\ClientesRepositorio.cs",
+              "RelativeToolTip": "src\\PontualSystem.Infrastructure\\Repositorio\\ClientesRepositorio.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:45:16.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientesServico.cs",
+              "DocumentMoniker": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Application\\Servicos\\ClientesServico.cs",
+              "RelativeDocumentMoniker": "src\\PontualSystem.Application\\Servicos\\ClientesServico.cs",
+              "ToolTip": "C:\\Teste\\PontualSystem\\PontualSystem\\PontualSystem-BE\\src\\PontualSystem.Application\\Servicos\\ClientesServico.cs",
+              "RelativeToolTip": "src\\PontualSystem.Application\\Servicos\\ClientesServico.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAxwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:31:09.501Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

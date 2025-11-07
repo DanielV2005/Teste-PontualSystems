@@ -1,0 +1,5 @@
+.clickable-icon {
+  cursor: pointer; /* Mostra o ícone de ponteiro ao passar o mouse */
+  color: #666; /* Cor padrão */
+  transition: color 0.2s ease-in-out; /* Animação suave */
+}
